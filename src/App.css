@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #111827;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 500px;
+
+  background: rgba(255,255,255,.75);
+  backdrop-filter: blur(15px);
+
+  padding: 30px;
+  border-radius: 24px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,.08);
+}
+
+body.dark .calculator {
+  background: rgba(31,41,55,.85);
+  color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.theme-btn {
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.tip-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tip-buttons button {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #e5e7eb;
+}
+
+.tip-buttons button.active {
+  background: #3b82f6;
+  color: white;
+}
+
+.results {
+  display: grid;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.card {
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(255,255,255,.5);
+}
+
+body.dark .card {
+  background: rgba(255,255,255,.08);
+}
+
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.highlight {
+  border: 2px solid #3b82f6;
+}
